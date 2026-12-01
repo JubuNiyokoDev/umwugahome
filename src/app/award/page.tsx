@@ -196,8 +196,8 @@ export default function AwardPage() {
                     </CardHeader>
                     <CardContent className="space-y-6">
                         <div className="border-b pb-4">
-                            <h3 className="font-semibold">Lancement des inscriptions pour l'édition 2024</h3>
-                            <p className="text-sm text-muted-foreground">Les candidatures pour la prochaine édition de l'Umwuga Award sont maintenant ouvertes. Date limite : 31 Octobre 2024.</p>
+                            <h3 className="font-semibold">Lancement des inscriptions pour l'édition 2027</h3>
+                            <p className="text-sm text-muted-foreground">Les candidatures pour la prochaine édition de l'Umwuga Award sont maintenant ouvertes. Date limite : 31 Octobre 2027.</p>
                         </div>
                         <div className="border-b pb-4">
                             <h3 className="font-semibold">Retour sur la cérémonie de 2023</h3>
@@ -220,7 +220,7 @@ export default function AwardPage() {
             <div className="max-w-4xl mx-auto">
                 <Card>
                     <CardHeader className="text-center">
-                        <CardTitle className="font-headline text-2xl">Participez à l'édition 2024</CardTitle>
+                        <CardTitle className="font-headline text-2xl">Participez à l'édition 2027</CardTitle>
                         <p className="text-muted-foreground max-w-lg mx-auto">Vous êtes un artisan talentueux ? Vous repoussez les limites de votre art ? Tentez votre chance et devenez le prochain lauréat de l'Umwuga Award.</p>
                     </CardHeader>
                     <CardContent className="text-center">
