@@ -1,0 +1,19 @@
+# Production stack for the VPS (deployed by .github/workflows/deploy.yml).
+# The image is built by GitHub Actions and pulled from GHCR.
+# The host nginx proxies umwugahome.com to 127.0.0.1:3200.
+name: umwugahome
+
+services:
+  web:
+    image: ${APP_IMAGE:-ghcr.io/jubuniyokodev/umwugahome:latest}
+    env_file: .env
+    ports:
+      - "127.0.0.1:3200:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:3000/"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    mem_limit: 768m
+    restart: unless-stopped
