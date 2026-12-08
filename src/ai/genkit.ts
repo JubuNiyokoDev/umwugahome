@@ -1,7 +1,31 @@
 import {genkit} from 'genkit';
 import {googleAI} from '@genkit-ai/google-genai';
-import {openAICompatible} from '@genkit-ai/compat-oai';
+import {
+  compatOaiModelRef,
+  defineCompatOpenAIModel,
+  openAICompatible,
+  type PluginOptions,
+} from '@genkit-ai/compat-oai';
 import {xAI} from '@genkit-ai/compat-oai/xai';
+
+/**
+ * Genkit hands the plugin the model id without its provider prefix, and the
+ * compat-oai plugin then does `name.substring(name.indexOf('/') + 1)`, dropping
+ * everything before the first slash. Vendor-prefixed ids such as Groq's
+ * `openai/gpt-oss-120b` or OpenRouter's `nvidia/...:free` would lose their
+ * prefix and be rejected, so this resolver re-adds the provider name once to
+ * let the full id reach the API.
+ */
+const withFullModelId: (provider: string) => PluginOptions['resolver'] =
+  provider => (client, actionType, actionName) => {
+    if (actionType !== 'model') return undefined;
+    const name = `${provider}/${actionName}`;
+    return defineCompatOpenAIModel({
+      name,
+      client,
+      modelRef: compatOaiModelRef({name}),
+    });
+  };
 
 /**
  * The app talks to several model providers so a quota error, an overloaded
@@ -49,6 +73,7 @@ export const ai = genkit({
             name: 'groq',
             baseURL: 'https://api.groq.com/openai/v1',
             apiKey: groqKey,
+            resolver: withFullModelId('groq'),
           }),
         ]
       : []),
@@ -58,6 +83,7 @@ export const ai = genkit({
             name: 'openrouter',
             baseURL: 'https://openrouter.ai/api/v1',
             apiKey: openRouterKey,
+            resolver: withFullModelId('openrouter'),
           }),
         ]
       : []),
