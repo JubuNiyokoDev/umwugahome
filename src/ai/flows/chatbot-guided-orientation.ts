@@ -9,7 +9,7 @@
  * - ChatbotGuidedOrientationOutput - The return type for the chatbotGuidedorientation function.
  */
 
-import {ai} from '@/ai/genkit';
+import {AI_NOT_CONFIGURED_MESSAGE, ai, isAiConfigured} from '@/ai/genkit';
 import {z} from 'genkit';
 import { getFirestore, collection, getDocs, query, where, DocumentData, limit } from 'firebase/firestore';
 import { firebaseApp } from '@/firebase/config'; 
@@ -157,6 +157,9 @@ const ChatbotGuidedOrientationOutputSchema = z.object({
 export type ChatbotGuidedOrientationOutput = z.infer<typeof ChatbotGuidedOrientationOutputSchema>;
 
 export async function chatbotGuidedOrientation(input: ChatbotGuidedOrientationInput): Promise<ChatbotGuidedOrientationOutput> {
+  if (!isAiConfigured) {
+    return { response: AI_NOT_CONFIGURED_MESSAGE };
+  }
   return chatbotGuidedOrientationFlow(input);
 }
 

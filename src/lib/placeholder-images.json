@@ -9,43 +9,43 @@
     {
       "id": "artisan-2",
       "description": "Portrait d'un artisan maroquinier africain dans son atelier.",
-      "imageUrl": "https://images.unsplash.com/photo-1601925698381-3d5f41935b80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhZnJpY2FuJTIwbGVhdGhlcndvcmtlcnxlbnwwfHx8fDE3NjIxOTIzNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/artisan-2/1080",
       "imageHint": "african leatherworker"
     },
     {
       "id": "artisan-3",
       "description": "Portrait d'une potière africaine façonnant de l'argile.",
-      "imageUrl": "https://images.unsplash.com/photo-1578840212423-45f061e5a593?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwcG90dGVyeXxlbnwwfHx8fDE3NjIxOTI0NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/artisan-3/1080",
       "imageHint": "african pottery"
     },
     {
       "id": "artisan-4",
       "description": "Portrait d'un sculpteur sur bois burundais.",
-      "imageUrl": "https://images.unsplash.com/photo-1621992162986-effd83a178c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8YWZyaWNhbiUyMG1hbiUyMGNhcnBlbnRlcnxlbnwwfHx8fDE3NjE3NDU5NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/artisan-4/1080",
       "imageHint": "wood carver"
     },
     {
       "id": "artisan-5",
       "description": "Artisane bijoutière africaine souriante.",
-      "imageUrl": "https://images.unsplash.com/photo-1596280141662-341e3d0e1b5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxBbGFjaSUyMGZlbWFsZSUyMGpld2Vscnl8ZW58MHx8fHwxNzYzOTQxOTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/artisan-5/1080",
       "imageHint": "jewelry maker"
     },
     {
       "id": "artisan-6",
       "description": "Ferronnier africain travaillant dans son atelier.",
-      "imageUrl": "https://images.unsplash.com/photo-1645524888880-9280b1353381?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCbGFjayUyMGJyb3duJTIwbWV0YWx3b3JrZXJ8ZW58MHx8fHwxNzYzOTQyMDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/artisan-6/1080",
       "imageHint": "metal worker"
     },
     {
       "id": "artisan-7",
       "description": "Femme africaine travaillant sur un métier à tisser.",
-      "imageUrl": "https://images.unsplash.com/photo-1602093375372-872a449079a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxCbGFjayUyMHdvbWFuJTIwd2VhdmluZ3xlbnwwfHx8fDE3NjM5NDIwODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/artisan-7/1080",
       "imageHint": "woman weaving"
     },
     {
       "id": "artisan-8",
       "description": "Homme africain jouant d'un instrument de musique traditionnel.",
-      "imageUrl": "https://images.unsplash.com/photo-1623862243448-84c810f13515?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCbGFjayUyMG1hbiUyMHBsYXlpbmclMjB0cmFkaXRpb25hbCUyMGluc3RydW1lbnR8ZW58MHx8fHwxNzYzOTQyMTQ0fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/artisan-8/1080",
       "imageHint": "traditional musician"
     },
     {
@@ -63,7 +63,7 @@
     {
       "id": "product-3",
       "description": "Sac en cuir fait main avec des motifs africains.",
-      "imageUrl": "https://images.unsplash.com/photo-1591561959340-1ce8259e319a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsZWF0aGVyJTIwYmFnfGVufDB8fHx8MTc2MTc0NjI0MHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/product-3/1080",
       "imageHint": "leather bag"
     },
     {
@@ -75,43 +75,43 @@
     {
       "id": "product-5",
       "description": "Sets de table tissés.",
-      "imageUrl": "https://images.unsplash.com/photo-1605400262179-8873d9d309e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b3ZlbiUyMHBsYWNlbWF0fGVufDB8fHx8MTc2MTc0NjQyNnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/product-5/1080",
       "imageHint": "woven placemat"
     },
     {
       "id": "product-6",
       "description": "Sandales en cuir africain.",
-      "imageUrl": "https://images.unsplash.com/photo-1603486002664-a73197245ce3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsZWF0aGVyJTIwc2FuZGFsc3xlbnwwfHx8fDE3NjE3NDY0OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/product-6/1080",
       "imageHint": "leather sandals"
     },
     {
       "id": "product-7",
       "description": "Bol en argile peint à la main.",
-      "imageUrl": "https://images.unsplash.com/photo-1565080411514-e532a7638048?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwYWludGVkJTIwYm93bHxlbnwwfHx8fDE3NjE3NDY1NzJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/product-7/1080",
       "imageHint": "painted bowl"
     },
     {
       "id": "product-8",
       "description": "Masque africain traditionnel en bois.",
-      "imageUrl": "https://images.unsplash.com/photo-1533939947264-099a4c56e297?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b29kZW4lMjBtYXNrfGVufDB8fHx8MTc2MTc0NjY3OHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/product-8/1080",
       "imageHint": "wooden mask"
     },
     {
       "id": "product-9",
       "description": "Collier africain en perles colorées.",
-      "imageUrl": "https://images.unsplash.com/photo-1588974558230-e160acb28a27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxCbGFjayUyMGJlYWRlZCUyMG5lY2tsYWNlfGVufDB8fHx8MTczOTQyMjYzfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/product-9/1080",
       "imageHint": "beaded necklace"
     },
     {
       "id": "product-10",
       "description": "Porte-plante décoratif en fer forgé.",
-      "imageUrl": "https://images.unsplash.com/photo-1533692328991-0e1291b53589?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3cm91Z2h0JTIwaXJvbiUyMHBsYW50JTIwc3RhbmR8ZW58MHx8fHwxNzYzOTQyMzM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/product-10/1080",
       "imageHint": "wrought iron"
     },
     {
       "id": "product-11",
       "description": "Tissu africain coloré avec des motifs traditionnels.",
-      "imageUrl": "https://images.unsplash.com/photo-1524675545933-e04b4d061c16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCbGFjayUyMGZvbGslMjB0ZXh0aWxlfGVufDB8fHx8MTczOTQyNDEwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/product-11/1080",
       "imageHint": "african textile"
     },
     {
@@ -135,13 +135,13 @@
     {
       "id": "training-center-3",
       "description": "Femme africaine donnant une leçon de poterie.",
-      "imageUrl": "https://images.unsplash.com/photo-1558985121-82d52f643f88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCbGFjayUyMHdvbWFuJTIwdGVhY2hpbmclMjBwb3R0ZXJ5fGVufDB8fHx8MTczOTQyNjMzfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/training-center-3/1080",
       "imageHint": "pottery class"
     },
     {
       "id": "training-center-4",
       "description": "Personnes dans un cours de codage dans un environnement moderne.",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14694dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2RpbmclMjBib290Y2FtcHxlbnwwfHx8fDE3NjM5NDI3OTJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/training-center-4/1080",
       "imageHint": "coding class"
     },
     {
@@ -171,7 +171,7 @@
     {
       "id": "course-5",
       "description": "Vue de dessus de mains façonnant de l'argile sur un tour.",
-      "imageUrl": "https://images.unsplash.com/photo-1553881651-4334731b315a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb3R0ZXJ5JTIwd2hlZWx8ZW58MHx8fHwxNzYzOTQyOTQ0fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/course-5/1080",
       "imageHint": "pottery wheel"
     },
     {
@@ -183,7 +183,7 @@
     {
       "id": "course-7",
       "description": "Une imprimante 3D en action, créant un objet.",
-      "imageUrl": "https://images.unsplash.com/photo-1617791160536-595a724029a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHwzZCUyMHByaW50ZXJ8ZW58MHx8fHwxNzYzOTQzMDQwfDA&ixlib_rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/course-7/1080",
       "imageHint": "3d printer"
     },
     {
@@ -207,25 +207,25 @@
     {
       "id": "student-profile-1",
       "description": "Portrait d'une jeune étudiante africaine.",
-      "imageUrl": "https://images.unsplash.com/photo-1594367064223-3f16d542a127?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwc3R1ZGVudCUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MjE5MjkxN3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/student-profile-1/1080",
       "imageHint": "student portrait"
     },
     {
       "id": "student-profile-2",
       "description": "Portrait d'un jeune étudiant africain souriant.",
-      "imageUrl": "https://images.unsplash.com/photo-1615217036465-4a572c62c954?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCbGFjayUyMHByb3VkJTIwbWFufGVufDB8fHx8MTc2Mzk0NDEzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/student-profile-2/1080",
       "imageHint": "student portrait"
     },
     {
       "id": "mentor-profile-1",
       "description": "Portrait d'un mentor africain expérimenté.",
-      "imageUrl": "https://images.unsplash.com/photo-1565336125950-5f17a77e5243?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCbGFjayUyMGNvbmZpZGVudCUyMG1hbnxlbnwwfHx8fDE3NjM5NDM2NDR8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/mentor-profile-1/1080",
       "imageHint": "mentor portrait"
     },
     {
       "id": "mentor-profile-2",
       "description": "Portrait d'une femme d'affaires africaine servant de mentor.",
-      "imageUrl": "https://images.unsplash.com/photo-1582233479526-d9a0a049969d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhZnJpY2FuJTIwZmVtYWxlJTIwbWVudG9yJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyMTkzMDI1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/mentor-profile-2/1080",
       "imageHint": "mentor portrait"
     },
     {
@@ -237,61 +237,61 @@
     {
       "id": "award-laureate-1",
       "description": "Portrait d'une femme africaine fière.",
-      "imageUrl": "https://images.unsplash.com/photo-1610482613586-3476c5f7c74d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCbGFjayUyMHByb3VkJTIwd29tYW58ZW58MHx8fHwxNzYzOTQzNTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/award-laureate-1/1080",
       "imageHint": "proud woman"
     },
     {
       "id": "award-laureate-2",
       "description": "Portrait d'un homme africain confiant.",
-      "imageUrl": "https://images.unsplash.com/photo-1565336125950-5f17a77e5243?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCbGFjayUyMGNvbmZpZGVudCUyMG1hbnxlbnwwfHx8fDE3NjM5NDM2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/award-laureate-2/1080",
       "imageHint": "confident man"
     },
     {
       "id": "award-laureate-3",
       "description": "Portrait d'une jeune femme africaine créative.",
-      "imageUrl": "https://images.unsplash.com/photo-1533264696099-b3c9405b0674?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxZb3VuZyUyMEJsYWNrJTIwY3JlYXRpdmUlMjB3b21hbnxlbnwwfHx8fDE3NjM5NDM2ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/award-laureate-3/1080",
       "imageHint": "creative woman"
     },
     {
       "id": "award-laureate-4",
       "description": "Portrait d'un jeune homme africain souriant.",
-      "imageUrl": "https://images.unsplash.com/photo-1615217036465-4a572c62c954?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCbGFjayUyMHByb3VkJTIwbWFufGVufDB8fHx8MTc2Mzk0NDEzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/award-laureate-4/1080",
       "imageHint": "proud man"
     },
     {
       "id": "award-laureate-5",
       "description": "Portrait d'une femme africaine créative et pensive.",
-      "imageUrl": "https://images.unsplash.com/photo-1488161628813-04466f872d24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxZb3VuZyUyMEJsYWNrJTIwY3JlYXRpdmUlMjB3b21hbnxlbnwwfHx8fDE3NjM5NDM2ODd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/award-laureate-5/1080",
       "imageHint": "creative woman"
     },
     {
       "id": "award-laureate-6",
       "description": "Portrait d'un homme africain fier.",
-      "imageUrl": "https://images.unsplash.com/photo-1615217036465-4a572c62c954?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxCbGFjayUyMHByb3VkJTIwbWFufGVufDB8fHx8MTc2Mzk0NDEzMXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/award-laureate-6/1080",
       "imageHint": "proud man"
     },
     {
       "id": "event-1",
       "description": "Scène de la cérémonie de remise des prix avec une audience africaine.",
-      "imageUrl": "https://images.unsplash.com/photo-1678846933589-38566b142431?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwYXdhcmQlMjBjZXJlbW9ueXxlbnwwfHx8fDE3NjM5NDQ1NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/event-1/1080",
       "imageHint": "award ceremony"
     },
     {
       "id": "event-2",
       "description": "Foule africaine applaudissant lors d'un événement.",
-      "imageUrl": "https://images.unsplash.com/photo-1678846933758-c21b3335559f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhZnJpY2FuJTIwYXVkZW5jZSUyMGNsYXBwaW5nfGVufDB8fHx8MTc2Mzk0NDYxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/event-2/1080",
       "imageHint": "audience clapping"
     },
     {
       "id": "event-3",
       "description": "Un lauréat noir recevant son prix sur scène.",
-      "imageUrl": "https://images.unsplash.com/photo-1678846933795-3652e00f9175?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhZnJpY2FuJTIwYXdhcmQlMjBjZXJlbW9ueXxlbnwwfHx8fDE3NjM5NDQ1NjJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/event-3/1080",
       "imageHint": "award winner"
     },
     {
       "id": "event-4",
       "description": "Gros plan sur un trophée avec un fond africain.",
-      "imageUrl": "https://images.unsplash.com/photo-1594312523249-195329388dfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cm9waHl8ZW58MHx8fHwxNzYzOTQ0MDAxfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/event-4/1080",
       "imageHint": "trophy"
     },
     {
@@ -303,7 +303,7 @@
     {
       "id": "event-6",
       "description": "Artisans noirs exposant leurs œuvres lors de l'événement.",
-      "imageUrl": "https://images.unsplash.com/photo-1611095965933-28929314e38c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwYXJ0JTIwZXhoaWJpdGlvbnxlbnwwfHx8fDE3NjM5NDQ3MjB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/event-6/1080",
       "imageHint": "art exhibition"
     },
     {
@@ -315,7 +315,7 @@
     {
       "id": "event-8",
       "description": "Personnes noires applaudissant debout.",
-      "imageUrl": "https://images.unsplash.com/photo-1678846933758-c21b3335559f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhZnJpY2FuJTIwYXVkZW5jZSUyMGNsYXBwaW5nfGVufDB8fHx8MTc2Mzk0NDYxMHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/event-8/1080",
       "imageHint": "people clapping"
     },
     {

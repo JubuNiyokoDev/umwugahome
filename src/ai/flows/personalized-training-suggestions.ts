@@ -8,7 +8,7 @@
  * - PersonalizedTrainingSuggestionsOutput - The return type for the getPersonalizedTrainingSuggestions function.
  */
 
-import {ai} from '@/ai/genkit';
+import {ai, isAiConfigured} from '@/ai/genkit';
 import {z} from 'genkit';
 
 const PersonalizedTrainingSuggestionsInputSchema = z.object({
@@ -39,6 +39,9 @@ export type PersonalizedTrainingSuggestionsOutput = z.infer<
 export async function getPersonalizedTrainingSuggestions(
   input: PersonalizedTrainingSuggestionsInput
 ): Promise<PersonalizedTrainingSuggestionsOutput> {
+  if (!isAiConfigured) {
+    return [];
+  }
   return personalizedTrainingSuggestionsFlow(input);
 }
 

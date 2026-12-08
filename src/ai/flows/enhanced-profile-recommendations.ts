@@ -7,7 +7,7 @@
  * - ProfileRecommendationsOutput - The return type for the getProfileRecommendations function.
  */
 
-import {ai} from '@/ai/genkit';
+import {AI_NOT_CONFIGURED_MESSAGE, ai, isAiConfigured} from '@/ai/genkit';
 import {z} from 'genkit';
 
 const ProfileRecommendationsInputSchema = z.object({
@@ -30,6 +30,9 @@ export type ProfileRecommendationsOutput = z.infer<typeof ProfileRecommendations
 export async function getProfileRecommendations(
   input: ProfileRecommendationsInput
 ): Promise<ProfileRecommendationsOutput> {
+  if (!isAiConfigured) {
+    return { recommendations: AI_NOT_CONFIGURED_MESSAGE };
+  }
   return profileRecommendationsFlow(input);
 }
 
