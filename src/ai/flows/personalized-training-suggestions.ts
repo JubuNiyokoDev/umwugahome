@@ -8,7 +8,7 @@
  * - PersonalizedTrainingSuggestionsOutput - The return type for the getPersonalizedTrainingSuggestions function.
  */
 
-import {ai, isAiConfigured} from '@/ai/genkit';
+import {ai, isAiConfigured, isAiTransient, withModelFallback} from '@/ai/genkit';
 import {z} from 'genkit';
 
 const PersonalizedTrainingSuggestionsInputSchema = z.object({
@@ -42,7 +42,15 @@ export async function getPersonalizedTrainingSuggestions(
   if (!isAiConfigured) {
     return [];
   }
-  return personalizedTrainingSuggestionsFlow(input);
+  try {
+    return await personalizedTrainingSuggestionsFlow(input);
+  } catch (error) {
+    if (isAiTransient(error)) {
+      console.warn('AI suggestions skipped, all models are busy:', (error as Error).message);
+      return [];
+    }
+    throw error;
+  }
 }
 
 const prompt = ai.definePrompt({
@@ -67,7 +75,7 @@ const personalizedTrainingSuggestionsFlow = ai.defineFlow(
     outputSchema: PersonalizedTrainingSuggestionsOutputSchema,
   },
   async input => {
-    const {output} = await prompt(input);
+    const {output} = await withModelFallback(model => prompt(input, {model}));
     return output!;
   }
 );

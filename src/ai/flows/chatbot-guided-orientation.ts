@@ -9,7 +9,14 @@
  * - ChatbotGuidedOrientationOutput - The return type for the chatbotGuidedorientation function.
  */
 
-import {AI_NOT_CONFIGURED_MESSAGE, ai, isAiConfigured} from '@/ai/genkit';
+import {
+  AI_BUSY_MESSAGE,
+  AI_NOT_CONFIGURED_MESSAGE,
+  ai,
+  isAiConfigured,
+  isAiTransient,
+  withModelFallback,
+} from '@/ai/genkit';
 import {z} from 'genkit';
 import { getFirestore, collection, getDocs, query, where, DocumentData, limit } from 'firebase/firestore';
 import { firebaseApp } from '@/firebase/config'; 
@@ -160,7 +167,14 @@ export async function chatbotGuidedOrientation(input: ChatbotGuidedOrientationIn
   if (!isAiConfigured) {
     return { response: AI_NOT_CONFIGURED_MESSAGE };
   }
-  return chatbotGuidedOrientationFlow(input);
+  try {
+    return await chatbotGuidedOrientationFlow(input);
+  } catch (error) {
+    if (isAiTransient(error)) {
+      return { response: AI_BUSY_MESSAGE };
+    }
+    throw error;
+  }
 }
 
 const chatbotGuidedOrientationPrompt = ai.definePrompt({
@@ -201,7 +215,9 @@ const chatbotGuidedOrientationFlow = ai.defineFlow(
     outputSchema: ChatbotGuidedOrientationOutputSchema,
   },
   async input => {
-    const {output} = await chatbotGuidedOrientationPrompt(input);
+    const {output} = await withModelFallback(model =>
+      chatbotGuidedOrientationPrompt(input, {model})
+    );
     return output!;
   }
 );

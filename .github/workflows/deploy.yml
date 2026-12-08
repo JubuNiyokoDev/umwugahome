@@ -86,16 +86,22 @@ jobs:
           VPS: ${{ secrets.VPS_USER }}@${{ secrets.VPS_HOST }}
           APP_ENV: ${{ secrets.APP_ENV }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
         run: |
           umask 077
           {
             printf '%s\n' "$APP_ENV"
             printf 'APP_IMAGE=%s:%s\n' "$IMAGE" "$GITHUB_SHA"
-            if [ -n "$GEMINI_API_KEY" ]; then
-              printf 'GEMINI_API_KEY=%s\n' "$GEMINI_API_KEY"
-            fi
+            for name in GEMINI_API_KEY GROQ_API_KEY OPENROUTER_API_KEY XAI_API_KEY; do
+              value="${!name}"
+              if [ -n "$value" ]; then
+                printf '%s=%s\n' "$name" "$value"
+              fi
+            done
           } > .env.deploy
-          grep -q '^GEMINI_API_KEY=' .env.deploy || echo "::warning::GEMINI_API_KEY is not in the deployed .env: AI features will be disabled"
+          grep -Eq '^(GEMINI|GROQ|OPENROUTER)_API_KEY=' .env.deploy || echo "::warning::No AI provider key is in the deployed .env: AI features will be disabled"
           scp -i ~/.ssh/deploy_key docker-compose.prod.yml "$VPS:$DEPLOY_DIR/compose.yaml"
           scp -i ~/.ssh/deploy_key .env.deploy "$VPS:$DEPLOY_DIR/.env"
           ssh -i ~/.ssh/deploy_key "$VPS" "chmod 600 '$DEPLOY_DIR/.env'"

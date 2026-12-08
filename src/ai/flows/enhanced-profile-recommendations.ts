@@ -7,7 +7,14 @@
  * - ProfileRecommendationsOutput - The return type for the getProfileRecommendations function.
  */
 
-import {AI_NOT_CONFIGURED_MESSAGE, ai, isAiConfigured} from '@/ai/genkit';
+import {
+  AI_BUSY_MESSAGE,
+  AI_NOT_CONFIGURED_MESSAGE,
+  ai,
+  isAiConfigured,
+  isAiTransient,
+  withModelFallback,
+} from '@/ai/genkit';
 import {z} from 'genkit';
 
 const ProfileRecommendationsInputSchema = z.object({
@@ -33,7 +40,14 @@ export async function getProfileRecommendations(
   if (!isAiConfigured) {
     return { recommendations: AI_NOT_CONFIGURED_MESSAGE };
   }
-  return profileRecommendationsFlow(input);
+  try {
+    return await profileRecommendationsFlow(input);
+  } catch (error) {
+    if (isAiTransient(error)) {
+      return { recommendations: AI_BUSY_MESSAGE };
+    }
+    throw error;
+  }
 }
 
 const profileRecommendationsPrompt = ai.definePrompt({
@@ -58,7 +72,9 @@ const profileRecommendationsFlow = ai.defineFlow(
     outputSchema: ProfileRecommendationsOutputSchema,
   },
   async input => {
-    const {output} = await profileRecommendationsPrompt(input);
+    const {output} = await withModelFallback(model =>
+      profileRecommendationsPrompt(input, {model})
+    );
     return output!;
   }
 );
